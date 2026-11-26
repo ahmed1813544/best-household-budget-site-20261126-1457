@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — The Hartley Household Budget</title>
+<meta name="description" content="HearthLedger keeps one household's money in one place: income, spending, bills, savings goals and a monthly plan, all on one page.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e4d3b'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='%23f2c14e' font-family='Georgia,serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">H</span>
+    <span class="brand-name">HearthLedger</span>
+    <span class="brand-sub">the Hartley household budget</span>
+  </a>
+  <div class="month-switch" role="group" aria-label="Month">
+    <button id="month-prev" type="button" aria-label="Previous month">&#8249;</button>
+    <span id="month-label" class="month-label">November 2026</span>
+    <button id="month-next" type="button" aria-label="Next month">&#8250;</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidenav" aria-label="Sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/planner" data-route="planner">Budget planner</a>
+    <div class="nav-note">
+      <strong>November at a glance</strong>
+      <span id="nav-note-line">Left to spend: $1,214</span>
+    </div>
+  </nav>
+
+  <main id="view" class="view" tabindex="-1"></main>
+</div>
+
+<footer class="foot">
+  <p>HearthLedger is a demo budget book for the fictional Hartley household. Figures are sample figures you can edit — add a transaction and every total updates.</p>
+  <p><a href="#/">Dashboard</a> · <a href="#/transactions">Transactions</a> · <a href="#/budgets">Budgets</a> · <a href="#/bills">Bills</a> · <a href="#/goals">Savings goals</a> · <a href="#/planner">Budget planner</a></p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
